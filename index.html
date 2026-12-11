@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>De Harenne — Espaces verts & forestiers · Stoumont</title>
+<meta name="description" content="De Harenne, entreprise en espaces verts et forestiers à Stoumont (vallée de l'Amblève) : plantation de haies et d'arbres, agroforesterie, entretien de parcs, taille et élagage. Contactez Rodolphe De Harenne.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f3a2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f8f5ee;          /* crème */
+  --bg-2:#ece8da;        /* crème soutenu */
+  --card:#fdfbf7;
+  --ink:#1c2a20;         /* vert très sombre */
+  --ink-soft:#4d5b50;
+  --green:#1f3a2b;       /* vert forêt */
+  --green-2:#2c4d39;
+  --ochre:#c08a3e;       /* accent */
+  --line:#d9d3c2;
+  --cream-on-dark:#f3efe4;
+  --serif:"Libre Baskerville", Georgia, serif;
+  --sans:"IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --pad:clamp(20px,5vw,48px);
+  --max:1180px;
+  --radius:2px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--ochre);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacing:-.005em}
+h2{font-size:clamp(28px,5.4vw,42px);margin:.5em 0 .6em}
+h3{font-size:20px}
+.lead{font-size:clamp(16px,2.2vw,18px);color:var(--ink-soft);max-width:62ch}
+section{scroll-margin-top:64px}
+
+/* ---------- Header ---------- */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,box-shadow .35s,color .35s;color:var(--cream-on-dark);padding-top:env(safe-area-inset-top)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.hdr.solid{background:rgba(248,245,238,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{font-family:var(--serif);font-weight:400;font-size:18px;display:block;line-height:1.1}
+.brand small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.nav{display:none;gap:30px;font-size:14px}
+.nav a{text-decoration:none;opacity:.9;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.nav .cta{border:1px solid currentColor;padding:7px 16px;border-radius:40px}
+.nav .cta::after{display:none}
+.burger{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px}
+.burger span{display:block;width:22px;height:1.5px;background:currentColor;position:relative;transition:transform .3s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:22px;height:1.5px;background:currentColor;transition:transform .3s,top .3s}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+.menu-open .burger span{background:transparent}
+.menu-open .burger span::before{top:0;transform:rotate(45deg)}
+.menu-open .burger span::after{top:0;transform:rotate(-45deg)}
+.menu-open .hdr{color:var(--cream-on-dark);background:transparent;box-shadow:none;backdrop-filter:none}
+.mnav{position:fixed;inset:0;z-index:40;background:var(--green);color:var(--cream-on-dark);display:flex;flex-direction:column;justify-content:center;padding:90px var(--pad) 40px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.menu-open .mnav{opacity:1;visibility:visible}
+.mnav a{font-family:var(--serif);font-size:30px;text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(243,239,228,.14);display:flex;justify-content:space-between;align-items:baseline}
+.mnav a span{font-family:var(--sans);font-size:12px;color:var(--ochre);letter-spacing:.2em}
+.mnav .mcontact{margin-top:32px;font-size:15px;line-height:1.9;opacity:.85}
+.mnav .mcontact a{font-family:var(--sans);font-size:15px;border:0;padding:0;display:block}
+@media (min-width:900px){.nav{display:flex;align-items:center}.burger,.mnav{display:none}}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream-on-dark);overflow:hidden;background:var(--green)}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 40%;transform:scale(1.06);animation:heroZoom 14s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,28,20,.55) 0%,rgba(16,28,20,.15) 35%,rgba(16,28,20,.55) 65%,rgba(16,28,20,.9) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(28px,6vh,64px);padding-top:110px}
+.hero h1{font-size:clamp(36px,8.4vw,68px);max-width:16ch;margin:16px 0 18px}
+.hero p.sub{max-width:46ch;font-size:clamp(15px,2.1vw,18px);opacity:.9}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:40px;font-size:15px;font-weight:500;text-decoration:none;transition:transform .2s,background .25s,color .25s}
+.btn:active{transform:scale(.97)}
+.btn-light{background:var(--cream-on-dark);color:var(--green)}
+.btn-light:hover{background:#fff}
+.btn-ghost{border:1px solid rgba(243,239,228,.6);color:var(--cream-on-dark)}
+.btn-ghost:hover{background:rgba(243,239,228,.12)}
+.btn-dark{background:var(--green);color:var(--cream-on-dark)}
+.btn-dark:hover{background:var(--green-2)}
+.btn svg{width:18px;height:18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(32px,7vh,64px);padding-top:22px;border-top:1px solid rgba(243,239,228,.28)}
+.stats b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(22px,4.6vw,34px);line-height:1.1}
+.stats span{display:block;font-size:12.5px;opacity:.8;margin-top:4px;line-height:1.35}
+
+/* ---------- Présentation ---------- */
+.band{background:var(--bg-2)}
+.pres{padding:clamp(64px,10vw,120px) 0}
+.pres-grid{display:grid;gap:36px}
+.pres-text p+p{margin-top:1em}
+.pres-text .sig{margin-top:28px;display:flex;align-items:center;gap:14px}
+.pres-text .sig .mono{width:52px;height:52px;border-radius:50%;background:var(--green);color:var(--cream-on-dark);display:grid;place-items:center;font-family:var(--serif);font-size:18px}
+.pres-text .sig b{display:block;font-weight:500}
+.pres-text .sig span{font-size:14px;color:var(--ink-soft)}
+figure.cap figcaption{font-family:var(--serif);font-style:italic;font-size:14px;color:var(--ink-soft);margin-top:10px}
+.pres-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:900px){.pres-grid{grid-template-columns:1.05fr 1fr;align-items:center;gap:72px}}
+
+/* ---------- Services ---------- */
+.services{padding:clamp(64px,10vw,120px) 0}
+.svc-grid{display:grid;gap:0;margin-top:36px;border-top:1px solid var(--line)}
+.svc{padding:28px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:4px 14px}
+.svc .num{font-family:var(--serif);font-size:14px;color:var(--ochre);padding-top:4px}
+.svc h3{margin-bottom:10px}
+.svc ul{list-style:none;grid-column:2;font-size:15px;color:var(--ink-soft)}
+.svc li{padding:3px 0 3px 18px;position:relative}
+.svc li::before{content:"";position:absolute;left:0;top:.85em;width:8px;height:1px;background:var(--ochre)}
+@media (min-width:700px){.svc-grid{grid-template-columns:1fr 1fr;column-gap:48px}}
+@media (min-width:1040px){.svc-grid{grid-template-columns:repeat(3,1fr)}.svc{grid-template-columns:1fr;padding:34px 0}.svc ul{grid-column:1}}
+
+/* ---------- Portfolio ---------- */
+.folio{padding:clamp(64px,10vw,120px) 0;background:var(--card);border-top:1px solid var(--line)}
+.folio-head{display:flex;flex-direction:column;gap:6px}
+.filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:22px calc(var(--pad) * -1) 28px;padding:2px var(--pad)}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 18px;border:1px solid var(--line);border-radius:40px;font-size:14px;color:var(--ink-soft);transition:all .25s;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--cream-on-dark)}
+.chip .n{font-size:11px;opacity:.6;margin-left:6px}
+.grid{columns:2;column-gap:10px}
+.item{break-inside:avoid;margin-bottom:10px;position:relative;cursor:zoom-in;overflow:hidden;background:var(--bg-2);opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.item.in{opacity:1;transform:none}
+.item.hide{display:none}
+.item img{width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .4s}
+.item .meta{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(14,24,18,.78));color:var(--cream-on-dark)}
+.item .meta i{font-family:var(--serif);font-size:13px;line-height:1.3;display:block}
+.item .meta span{font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+@media (hover:hover){.item .meta{opacity:0;transition:opacity .35s}.item:hover .meta{opacity:1}.item:hover img{transform:scale(1.04)}}
+@media (min-width:700px){.grid{columns:3;column-gap:14px}.item{margin-bottom:14px}.item .meta i{font-size:15px}}
+@media (min-width:1100px){.grid{columns:4}}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(12,20,15,.97);display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;touch-action:pan-y}
+.lb.open{opacity:1;visibility:visible}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top)) 12px 10px 20px;color:var(--cream-on-dark);font-size:13px;letter-spacing:.12em}
+.lb-close{width:48px;height:48px;display:grid;place-items:center}
+.lb-stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:0 8px;position:relative}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;transition:opacity .25s}
+.lb-cap{color:var(--cream-on-dark);padding:14px 20px calc(18px + env(safe-area-inset-bottom));text-align:center}
+.lb-cap b{font-family:var(--serif);font-weight:400;font-size:18px;display:block}
+.lb-cap span{font-size:14px;opacity:.7}
+.lb-arrow{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;background:rgba(243,239,228,.1);color:var(--cream-on-dark);display:none;place-items:center}
+.lb-arrow.prev{left:16px}.lb-arrow.next{right:16px}
+@media (min-width:800px){.lb-arrow{display:grid}.lb-stage{padding:0 90px}}
+
+/* ---------- Citation ---------- */
+.quote{background:var(--green);color:var(--cream-on-dark);padding:clamp(72px,12vw,140px) 0;position:relative;overflow:hidden}
+.quote blockquote{font-family:var(--serif);font-size:clamp(24px,4.4vw,40px);line-height:1.3;max-width:24ch;margin-top:18px}
+.quote blockquote em{color:#d9b57a;font-style:italic}
+.quote p.note{margin-top:28px;max-width:56ch;opacity:.78;font-size:15px}
+.quote svg.leaf{position:absolute;right:-60px;bottom:-60px;width:340px;opacity:.07}
+
+/* ---------- Méthode ---------- */
+.method{padding:clamp(64px,10vw,120px) 0}
+.steps{list-style:none;margin-top:32px;display:grid;gap:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:64px 1fr;padding:24px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps .n{font-family:var(--serif);font-size:30px;color:var(--ochre);line-height:1}
+.steps h3{margin-bottom:6px}
+.steps p{color:var(--ink-soft);font-size:15px}
+@media (min-width:900px){.steps{grid-template-columns:repeat(4,1fr);gap:28px}.steps li{grid-template-columns:1fr;border-bottom:1px solid var(--line);gap:18px}}
+
+/* ---------- Zone ---------- */
+.zone{padding:clamp(64px,10vw,110px) 0}
+.zone-grid{display:grid;gap:32px}
+.zone-img img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.towns span{border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:30px;font-size:14px}
+@media (min-width:900px){.zone-grid{grid-template-columns:1fr 1.2fr;align-items:center;gap:64px}}
+
+/* ---------- Contact ---------- */
+.contact{padding:clamp(64px,10vw,120px) 0 clamp(90px,12vw,120px)}
+.contact-grid{display:grid;gap:40px;margin-top:28px}
+.expert{background:var(--green);color:var(--cream-on-dark);padding:30px 26px}
+.expert .who{display:flex;gap:16px;align-items:center;padding-bottom:22px;border-bottom:1px solid rgba(243,239,228,.18)}
+.expert .mono{width:64px;height:64px;border-radius:50%;background:var(--cream-on-dark);color:var(--green);display:grid;place-items:center;font-family:var(--serif);font-size:22px;flex:none}
+.expert .who b{font-family:var(--serif);font-weight:400;font-size:21px;display:block;line-height:1.2}
+.expert .who span{font-size:14px;opacity:.75}
+.expert dl{margin-top:8px}
+.expert .row{display:grid;grid-template-columns:24px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(243,239,228,.12);align-items:start;text-decoration:none}
+.expert .row:last-child{border-bottom:0}
+.expert .row svg{width:20px;height:20px;opacity:.85;margin-top:2px}
+.expert dt{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.6}
+.expert dd{font-size:16px}
+.expert a.row:hover dd{text-decoration:underline;text-underline-offset:3px}
+.expert .btn{width:100%;margin-top:22px}
+form{display:grid;gap:16px}
+.field label{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.field label i{color:var(--ochre);font-style:normal}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:13px 14px;min-height:50px;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%234d5b50' stroke-width='1.5'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(31,58,43,.12)}
+.two{display:grid;gap:16px}
+@media (min-width:600px){.two{grid-template-columns:1fr 1fr}}
+form .fine{font-size:13px;color:var(--ink-soft)}
+form .btn{justify-self:start}
+@media (max-width:599px){form .btn{width:100%}}
+@media (min-width:960px){.contact-grid{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}.expert{position:sticky;top:90px}}
+
+/* ---------- Footer ---------- */
+footer{background:#15271d;color:rgba(243,239,228,.7);padding:44px 0 calc(100px + env(safe-area-inset-bottom));font-size:14px}
+footer .wrap{display:grid;gap:18px}
+footer .brand{color:var(--cream-on-dark)}
+footer a{text-decoration:none}
+footer a:hover{color:var(--cream-on-dark)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 22px}
+@media (min-width:900px){footer{padding-bottom:44px}footer .wrap{grid-template-columns:1fr auto;align-items:center}}
+
+/* ---------- Barre mobile ---------- */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(248,245,238,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s}
+.mbar.show{transform:none}
+.mbar .btn{min-height:48px;padding:0 12px}
+@media (min-width:900px){.mbar{display:none}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.item{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Logo réutilisable -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.2"/>
+    <path d="M20 31V15" stroke="currentColor" stroke-width="1.3" fill="none"/>
+    <path d="M20 22c-5 0-8-3-8.5-8 5 0 8 3 8.5 8z" fill="currentColor" opacity=".9"/>
+    <path d="M20 18c4.2 0 7-2.6 7.4-6.8-4.2 0-7 2.6-7.4 6.8z" fill="currentColor" opacity=".6"/>
+    <path d="M13 31h14" stroke="currentColor" stroke-width="1.2"/>
+  </symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="De Harenne — accueil">
+      <svg><use href="#logo"/></svg>
+      <span><b>De Harenne</b><small>Espaces verts</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#methode">Méthode</a>
+      <a href="#zone">Zone</a>
+      <a href="#contact" class="cta">Contacter l'expert</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <a href="#services">Services <span>01</span></a>
+  <a href="#realisations">Réalisations <span>02</span></a>
+  <a href="#methode">Méthode <span>03</span></a>
+  <a href="#zone">Zone d'intervention <span>04</span></a>
+  <a href="#contact">Contact <span>05</span></a>
+  <div class="mcontact">
+    <a href="tel:+32479436223">0479 43 62 23</a>
+    <a href="mailto:rdeharenne@outlook.be">rdeharenne@outlook.be</a>
+    Route de l'Amblève 23, 4987 Stoumont
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Présentation">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="wrap">
+      <p class="eyebrow">Espaces verts & forestiers — Stoumont</p>
+      <h1>Planter aujourd'hui les paysages de demain.</h1>
+      <p class="sub">Haies, arbres, vergers et parcs : De Harenne conçoit, plante et entretient vos espaces verts dans la vallée de l'Amblève et l'Ardenne liégeoise.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-light" href="#contact">Demander un devis <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="tel:+32479436223"><svg><use href="#i-phone"/></svg> 0479 43 62 23</a>
+      </div>
+      <div class="stats">
+        <div><b>25&nbsp;ans</b><span>de métier sur le terrain</span></div>
+        <div><b>Haies</b><span>arbres & vergers sur mesure</span></div>
+        <div><b>Amblève</b><span>Stoumont & alentours</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÉSENTATION -->
+  <section class="band" id="presentation">
+    <div class="wrap pres">
+      <div class="pres-grid">
+        <div class="pres-text rv">
+          <p class="eyebrow">L'entreprise</p>
+          <h2>Un artisan du paysage, ancré dans l'Amblève.</h2>
+          <p class="lead">Installée à Stoumont, De Harenne est une entreprise familiale en espaces verts et forestiers. Particuliers, agriculteurs, propriétaires de parcs ou de bois&nbsp;: chaque chantier est suivi personnellement, de la première visite à l'entretien des années suivantes.</p>
+          <p class="lead">Notre spécialité&nbsp;: remettre l'arbre et la haie au cœur du paysage — plantations champêtres, alignements, vergers et projets agroforestiers — sans oublier l'entretien soigné des parcs et jardins.</p>
+          <div class="sig">
+            <div class="mono">RH</div>
+            <div><b>Rodolphe De Harenne</b><span>Fondateur — entrepreneur parcs, jardins & forêts</span></div>
+          </div>
+        </div>
+        <figure class="pres-img cap rv">
+          <img id="presImg" alt="Plantation sur un coteau ardennais" loading="lazy" referrerpolicy="no-referrer">
+          <figcaption>Nouvelle haie et arbres isolés sur un coteau, automne.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <p class="eyebrow">Savoir-faire</p>
+      <h2>Nos domaines d'intervention</h2>
+      <p class="lead">Du jeune plant au grand sujet, du jardin privé à la parcelle agricole.</p>
+      <div class="svc-grid">
+        <article class="svc rv"><span class="num">01</span><h3>Plantation de haies</h3>
+          <ul><li>Haies champêtres & bocagères</li><li>Essences indigènes adaptées au sol</li><li>Piquetage, paillage, protections</li><li>Haies brise-vent & de clôture</li></ul></article>
+        <article class="svc rv"><span class="num">02</span><h3>Arbres & vergers</h3>
+          <ul><li>Plantation de beaux sujets</li><li>Alignements & allées</li><li>Vergers hautes-tiges</li><li>Tuteurage & protection gibier/bétail</li></ul></article>
+        <article class="svc rv"><span class="num">03</span><h3>Agroforesterie</h3>
+          <ul><li>Arbres et haies en parcelles agricoles</li><li>Lignes d'arbres en prairie</li><li>Accompagnement des projets subsidiés</li><li>Biodiversité, sols & ressource en eau</li></ul></article>
+        <article class="svc rv"><span class="num">04</span><h3>Entretien de parcs & jardins</h3>
+          <ul><li>Tonte, fauche & gestion différenciée</li><li>Taille de haies & topiaires</li><li>Abords d'étangs et massifs</li><li>Contrats d'entretien à l'année</li></ul></article>
+        <article class="svc rv"><span class="num">05</span><h3>Taille, élagage & abattage</h3>
+          <ul><li>Tailles d'hiver & de formation</li><li>Élagage d'arbres</li><li>Abattage d'arbres dangereux</li><li>Dessouchage & broyage des végétaux</li></ul></article>
+        <article class="svc rv"><span class="num">06</span><h3>Travaux forestiers</h3>
+          <ul><li>Plantations en lisière & reboisement</li><li>Dégagements de jeunes plantations</li><li>Entretien de chemins & coupe-feux</li><li>Conseil aux propriétaires de bois</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="folio" id="realisations">
+    <div class="wrap">
+      <div class="folio-head">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Réalisations</h2>
+        <p class="lead">Quelques chantiers récents, de la plantation à l'entretien. Touchez une photo pour l'agrandir.</p>
+      </div>
+      <div class="filters" role="toolbar" aria-label="Filtrer les réalisations" id="filters">
+        <button class="chip" data-f="all" aria-pressed="true">Tout<span class="n"></span></button>
+        <button class="chip" data-f="plantation" aria-pressed="false">Plantations<span class="n"></span></button>
+        <button class="chip" data-f="haies" aria-pressed="false">Haies<span class="n"></span></button>
+        <button class="chip" data-f="entretien" aria-pressed="false">Entretien<span class="n"></span></button>
+        <button class="chip" data-f="paysages" aria-pressed="false">Paysages<span class="n"></span></button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- CITATION -->
+  <section class="quote">
+    <svg class="leaf" viewBox="0 0 40 40"><use href="#logo" style="color:#f3efe4"/></svg>
+    <div class="wrap">
+      <p class="eyebrow">Notre conviction</p>
+      <blockquote class="rv">Associer l'arbre et la haie à la culture et à l'élevage, c'est <em>produire mieux</em> tout en protégeant l'eau, les sols et la biodiversité.</blockquote>
+      <p class="note rv">L'agroforesterie recouvre les pratiques qui réunissent, sur une même parcelle, des arbres — haies, alignements, bosquets — et une activité agricole. Une démarche que nous défendons sur chaque projet de plantation.</p>
+    </div>
+  </section>
+
+  <!-- MÉTHODE -->
+  <section class="method" id="methode">
+    <div class="wrap">
+      <p class="eyebrow">Méthode</p>
+      <h2>Comment se déroule un chantier</h2>
+      <ol class="steps">
+        <li class="rv"><span class="n">01</span><div><h3>Visite sur place</h3><p>On marche le terrain ensemble : sol, exposition, usages, contraintes. Le bon arbre au bon endroit.</p></div></li>
+        <li class="rv"><span class="n">02</span><div><h3>Proposition & devis</h3><p>Choix des essences, plan de plantation ou d'entretien, devis clair et détaillé.</p></div></li>
+        <li class="rv"><span class="n">03</span><div><h3>Réalisation</h3><p>Plantation ou travaux réalisés avec le matériel adapté, à la bonne saison.</p></div></li>
+        <li class="rv"><span class="n">04</span><div><h3>Suivi</h3><p>Regarnissage, tailles de formation et entretien : on reste à vos côtés les années suivantes.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ZONE -->
+  <section class="band zone" id="zone">
+    <div class="wrap zone-grid">
+      <div class="rv">
+        <p class="eyebrow">Zone d'intervention</p>
+        <h2>Stoumont et toute la vallée de l'Amblève</h2>
+        <p class="lead">Basés Route de l'Amblève à Stoumont, nous intervenons dans un large rayon en Ardenne liégeoise.</p>
+        <div class="towns">
+          <span>Stoumont</span><span>La Gleize</span><span>Trois-Ponts</span><span>Stavelot</span><span>Aywaille</span><span>Spa</span><span>Theux</span><span>Lierneux</span><span>Malmedy</span><span>Ferrières</span>
+        </div>
+      </div>
+      <figure class="zone-img cap rv">
+        <img id="zoneImg" alt="Panorama de la vallée de l'Amblève" loading="lazy" referrerpolicy="no-referrer">
+        <figcaption>Chantier d'aménagement face à la vallée.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Contact</p>
+      <h2>Parlons de votre projet</h2>
+      <p class="lead">Un appel suffit pour fixer une visite. Vous pouvez aussi décrire votre projet ci-dessous : nous revenons vers vous rapidement.</p>
+
+      <div class="contact-grid">
+        <aside class="expert rv" aria-label="Votre interlocuteur">
+          <div class="who">
+            <div class="mono">RH</div>
+            <div><b>Rodolphe De Harenne</b><span>Votre expert espaces verts & forestiers</span></div>
+          </div>
+          <dl>
+            <a class="row" href="tel:+32479436223"><svg><use href="#i-phone"/></svg><div><dt>Téléphone</dt><dd>0479 43 62 23</dd></div></a>
+            <a class="row" href="mailto:rdeharenne@outlook.be"><svg><use href="#i-mail"/></svg><div><dt>E-mail</dt><dd>rdeharenne@outlook.be</dd></div></a>
+            <a class="row" href="https://maps.google.com/?q=Route+de+l'Amblève+23,+4987+Stoumont" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><div><dt>Adresse</dt><dd>Route de l'Amblève 23<br>4987 Stoumont — Belgique</dd></div></a>
+            <div class="row"><svg><use href="#i-clock"/></svg><div><dt>Horaires</dt><dd>Lundi – vendredi : 8h00 – 17h30</dd></div></div>
+            <a class="row" href="https://www.facebook.com/profile.php?id=100064629342047" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg><div><dt>Facebook</dt><dd>De Harenne – Espaces verts</dd></div></a>
+          </dl>
+          <a class="btn btn-light" href="tel:+32479436223"><svg><use href="#i-phone"/></svg> Appeler maintenant</a>
+        </aside>
+
+        <form id="form" class="rv" novalidate>
+          <div class="two">
+            <div class="field"><label for="f-nom">Nom <i>*</i></label><input id="f-nom" name="nom" autocomplete="name" required></div>
+            <div class="field"><label for="f-tel">Téléphone <i>*</i></label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="two">
+            <div class="field"><label for="f-mail">E-mail</label><input id="f-mail" name="mail" type="email" inputmode="email" autocomplete="email"></div>
+            <div class="field"><label for="f-loc">Localité du chantier</label><input id="f-loc" name="loc" autocomplete="address-level2" placeholder="ex. Stoumont"></div>
+          </div>
+          <div class="field"><label for="f-type">Type de travaux</label>
+            <select id="f-type" name="type">
+              <option>Plantation de haies</option>
+              <option>Arbres & vergers</option>
+              <option>Projet agroforestier</option>
+              <option>Entretien de parc / jardin</option>
+              <option>Taille, élagage, abattage</option>
+              <option>Travaux forestiers</option>
+              <option>Autre demande</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-msg">Votre projet <i>*</i></label><textarea id="f-msg" name="msg" required placeholder="Surface, longueur de haie, essences souhaitées, délais…"></textarea></div>
+          <p class="fine">Vos coordonnées servent uniquement à vous recontacter.</p>
+          <button class="btn btn-dark" type="submit">Envoyer la demande <svg><use href="#i-arrow"/></svg></button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="brand"><svg><use href="#logo"/></svg><span><b>De Harenne</b><small>Espaces verts & forestiers</small></span></a>
+    <div class="links">
+      <a href="tel:+32479436223">0479 43 62 23</a>
+      <a href="mailto:rdeharenne@outlook.be">rdeharenne@outlook.be</a>
+      <a href="https://www.facebook.com/profile.php?id=100064629342047" target="_blank" rel="noopener">Facebook</a>
+      <span>© <span id="y"></span> De Harenne — Stoumont</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn-dark" href="tel:+32479436223"><svg><use href="#i-phone"/></svg> Appeler</a>
+  <a class="btn btn-ghost" style="color:var(--green);border-color:var(--green)" href="#contact">Devis gratuit</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+  <div class="lb-top"><span id="lbCount"></span><button class="lb-close" id="lbClose" aria-label="Fermer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <div class="lb-stage" id="lbStage">
+    <button class="lb-arrow prev" id="lbPrev" aria-label="Précédente"><svg width="22" height="22" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+    <img id="lbImg" alt="" referrerpolicy="no-referrer">
+    <button class="lb-arrow next" id="lbNext" aria-label="Suivante"><svg width="22" height="22"><use href="#i-arrow"/></svg></button>
+  </div>
+  <div class="lb-cap"><b id="lbT"></b><span id="lbD"></span></div>
+</div>
+
+<script>
+// Photos : page Facebook « De Harenne - Espaces verts » (dossier img/)
+
+window.HERO = "img/hero.jpg";
+
+// cat : plantation | haies | entretien | paysages
+window.PHOTOS = [
+  { id: "p34", cat: "haies", t: "Implantation d'une haie", d: "Piquetage et alignement avant plantation", w: 720, h: 960,
+    src: "img/p34.jpg" },
+  { id: "p13", cat: "plantation", t: "Alignement d'arbres tuteurés", d: "Jeunes arbres protégés, au printemps", w: 720, h: 960,
+    src: "img/p13.jpg" },
+  { id: "p3", cat: "paysages", t: "Haie et arbre isolé sur coteau", d: "Structurer le paysage agricole", w: 2048, h: 1536,
+    src: "img/p3.jpg" },
+  { id: "p16", cat: "haies", t: "Aubépine en fleur", d: "Essences indigènes pour une haie champêtre", w: 720, h: 960,
+    src: "img/p16.jpg" },
+  { id: "p18", cat: "entretien", t: "Abords d'étang", d: "Parc entretenu, fauche et tailles", w: 960, h: 720,
+    src: "img/p18.jpg" },
+  { id: "p54", cat: "haies", t: "Dégagement d'une jeune haie", d: "Débroussaillage entre les plants clôturés", w: 1536, h: 2048,
+    src: "img/p54.jpg" },
+  { id: "p73", cat: "paysages", t: "Aménagement d'abords avec vue", d: "Terrassement, clôture et préparation des plantations", w: 2048, h: 922,
+    src: "img/p73.jpg" },
+  { id: "p43", cat: "haies", t: "Haie fraîchement plantée", d: "Paillage et protections en place", w: 720, h: 960,
+    src: "img/p43.jpg" },
+  { id: "p15", cat: "entretien", t: "Fauche d'un chemin enherbé", d: "Entretien différencié des prairies", w: 960, h: 720,
+    src: "img/p15.jpg" },
+  { id: "p12", cat: "plantation", t: "Jeunes sujets au printemps", d: "Reprise de la plantation, un an après", w: 720, h: 960,
+    src: "img/p12.jpg" },
+  { id: "p62", cat: "haies", t: "Taille d'hiver d'une haie", d: "Février — haie bocagère en bord de champ", w: 960, h: 720,
+    src: "img/p62.jpg" },
+  { id: "p22", cat: "entretien", t: "Jardin d'eau", d: "Berges et massifs entretenus", w: 960, h: 720,
+    src: "img/p22.jpg" },
+  { id: "p44", cat: "plantation", t: "Préparation du terrain", d: "Matériel adapté aux grandes longueurs", w: 960, h: 720,
+    src: "img/p44.jpg" },
+  { id: "p19", cat: "entretien", t: "Parc arboré", d: "Entretien d'un parc, élagages", w: 720, h: 960,
+    src: "img/p19.jpg" },
+  { id: "p4", cat: "paysages", t: "Plantation sur coteau", d: "Nouvelle structure végétale en terrain pentu", w: 2048, h: 1536,
+    src: "img/p4.jpg" },
+  { id: "p37", cat: "plantation", t: "Arbres de haut-jet", d: "Tuteurage double pour les sujets exposés", w: 720, h: 960,
+    src: "img/p37.jpg" },
+  { id: "p75", cat: "paysages", t: "Panorama ardennais", d: "Forêts et prairies autour de Stoumont", w: 2048, h: 922,
+    src: "img/p75.jpg" },
+  { id: "p45", cat: "plantation", t: "Lisière forestière", d: "Plantation en bordure de bois", w: 720, h: 960,
+    src: "img/p45.jpg" },
+  { id: "p17", cat: "entretien", t: "Allée tondue", d: "Chemin de promenade dans un parc", w: 960, h: 720,
+    src: "img/p17.jpg" },
+  { id: "p39", cat: "plantation", t: "Ligne d'arbres", d: "Alignement agroforestier en prairie", w: 720, h: 960,
+    src: "img/p39.jpg" },
+  { id: "p11", cat: "plantation", t: "Chemin bordé de jeunes arbres", d: "Plantation d'accompagnement", w: 720, h: 960,
+    src: "img/p11.jpg" },
+  { id: "p78", cat: "plantation", t: "Préparation du sol", d: "Nivellement du terrain avant plantation", w: 922, h: 2048,
+    src: "img/p78.jpg" },
+  { id: "p6", cat: "haies", t: "Taille architecturée", d: "Haies et topiaires taillés au cordeau", w: 2048, h: 2048,
+    src: "img/p6.jpg" },
+  { id: "p9", cat: "entretien", t: "Pelouses et bordures", d: "Tonte, haies et finitions soignées", w: 2048, h: 2048,
+    src: "img/p9.jpg" },
+  { id: "p23", cat: "plantation", t: "Sujet isolé en prairie", d: "Arbre tuteuré et protégé du bétail", w: 720, h: 960,
+    src: "img/p23.jpg" },
+];
+
+</script>
+<script>
+(() => {
+  const P = window.PHOTOS, $ = s => document.querySelector(s);
+  const LABEL = {plantation:"Plantation", haies:"Haies", entretien:"Entretien", paysages:"Paysage"};
+  $("#y").textContent = new Date().getFullYear();
+
+  // Images fixes
+  $("#heroBg").style.backgroundImage = `url("${window.HERO}")`;
+  const byId = id => P.find(p => p.id === id);
+  $("#presImg").src = byId("p4").src;
+  $("#zoneImg").src = byId("p75").src;
+
+  // Portfolio (on retire les photos déjà utilisées ailleurs)
+  const used = new Set(["p4","p75"]);
+  const list = P.filter(p => !used.has(p.id));
+  const grid = $("#grid");
+  list.forEach((p, i) => {
+    const el = document.createElement("figure");
+    el.className = "item"; el.dataset.cat = p.cat; el.dataset.i = i;
+    el.innerHTML = `<img src="${p.src}" width="${p.w}" height="${p.h}" alt="${p.t}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <figcaption class="meta"><span>${LABEL[p.cat]}</span><i>${p.t}</i></figcaption>`;
+    el.addEventListener("click", () => openLb(i));
+    grid.appendChild(el);
+  });
+  document.querySelectorAll(".chip").forEach(c => {
+    const f = c.dataset.f;
+    c.querySelector(".n").textContent = f === "all" ? list.length : list.filter(p => p.cat === f).length;
+    c.addEventListener("click", () => {
+      document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+      grid.querySelectorAll(".item").forEach(it => {
+        const show = f === "all" || it.dataset.cat === f;
+        it.classList.toggle("hide", !show);
+        if (show) { it.classList.remove("in"); requestAnimationFrame(() => requestAnimationFrame(() => it.classList.add("in"))); }
+      });
+    });
+  });
+
+  // Apparition au scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {rootMargin: "0px 0px -8% 0px"});
+  document.querySelectorAll(".rv, .item").forEach(el => io.observe(el));
+
+  // Header + barre mobile
+  const hdr = $("#hdr"), mbar = $("#mbar"), contact = $("#contact");
+  const onScroll = () => {
+    const y = scrollY, h = innerHeight;
+    hdr.classList.toggle("solid", y > h * 0.75);
+    const cTop = contact.getBoundingClientRect().top;
+    mbar.classList.toggle("show", y > h * 0.6 && cTop > h * 0.4);
+  };
+  addEventListener("scroll", onScroll, {passive: true}); onScroll();
+
+  // Menu mobile
+  const burger = $("#burger"), mnav = $("#mnav");
+  const setMenu = open => {
+    document.body.classList.toggle("menu-open", open);
+    burger.setAttribute("aria-expanded", open); mnav.setAttribute("aria-hidden", !open);
+    burger.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    document.body.style.overflow = open ? "hidden" : "";
+  };
+  burger.addEventListener("click", () => setMenu(!document.body.classList.contains("menu-open")));
+  mnav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+
+  // Lightbox
+  const lb = $("#lb"), img = $("#lbImg");
+  let cur = 0, visible = [];
+  function openLb(i) {
+    visible = [...grid.querySelectorAll(".item:not(.hide)")].map(e => +e.dataset.i);
+    cur = visible.indexOf(i); show(); lb.classList.add("open"); document.body.style.overflow = "hidden";
+  }
+  function show() {
+    const p = list[visible[cur]];
+    img.style.opacity = 0;
+    img.onload = () => img.style.opacity = 1;
+    img.src = p.src; img.alt = p.t;
+    $("#lbT").textContent = p.t; $("#lbD").textContent = p.d;
+    $("#lbCount").textContent = `${String(cur + 1).padStart(2, "0")} / ${String(visible.length).padStart(2, "0")}`;
+  }
+  const step = d => { cur = (cur + d + visible.length) % visible.length; show(); };
+  const close = () => { lb.classList.remove("open"); document.body.style.overflow = ""; };
+  $("#lbClose").onclick = close; $("#lbPrev").onclick = e => { e.stopPropagation(); step(-1); }; $("#lbNext").onclick = e => { e.stopPropagation(); step(1); };
+  $("#lbStage").addEventListener("click", e => { if (e.target.id === "lbStage") close(); });
+  addEventListener("keydown", e => { if (!lb.classList.contains("open")) return; if (e.key === "Escape") close(); if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); });
+  let x0 = null, y0 = null;
+  lb.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, {passive: true});
+  lb.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) step(dx < 0 ? 1 : -1);
+    else if (dy > 90) close();
+    x0 = null;
+  });
+
+  // Formulaire → ouvre l'e-mail pré-rempli
+  $("#form").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target, req = [f.nom, f.tel, f.msg];
+    let ok = true;
+    req.forEach(i => { const bad = !i.value.trim(); i.style.borderColor = bad ? "#b5452f" : ""; if (bad && ok) { i.focus(); ok = false; } });
+    if (!ok) return;
+    const body = `Nom : ${f.nom.value}\nTéléphone : ${f.tel.value}\nE-mail : ${f.mail.value}\nLocalité : ${f.loc.value}\nType de travaux : ${f.type.value}\n\n${f.msg.value}`;
+    location.href = `mailto:rdeharenne@outlook.be?subject=${encodeURIComponent("Demande de devis — " + f.type.value)}&body=${encodeURIComponent(body)}`;
+  });
+})();
+</script>
+</body>
+</html>
